@@ -1,0 +1,4 @@
+expenses.csv
+budget.txt
+__pycache__/
+*.pyc
